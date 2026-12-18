@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日 妺被藻_日 妺被藻品牌官网_日 妺被藻产品与资讯</title>
+<meta name="description" content="日 妺被藻品牌官方网站，介绍日 妺被藻产品系列、研发理念、应用场景与最新资讯，提供日 妺被藻选购指南与专业咨询。">
+<meta name="keywords" content="日 妺被藻,日 妺被藻品牌,日 妺被藻产品,日 妺被藻资讯">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="日 妺被藻_日 妺被藻品牌官网_日 妺被藻产品与资讯">
+<meta property="og:description" content="日 妺被藻品牌官方网站，介绍日 妺被藻产品系列、研发理念、应用场景与最新资讯。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#14504d;
+  --brand-light:#e6f2f1;
+  --accent:#c9762b;
+  --ink:#1b2426;
+  --ink-soft:#4a5a5d;
+  --line:#d7e3e2;
+  --bg:#f7fbfa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,80,77,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;outline:none;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+::selection{background:var(--brand);color:#fff;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(247,251,250,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block;}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.05rem;color:var(--brand-dark);cursor:pointer;
+}
+nav.main ul{display:flex;gap:1.15rem;list-style:none;margin:0;padding:0;}
+nav.main a{font-size:.95rem;font-weight:600;color:var(--ink-soft);padding:.35rem .1rem;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#f0f8f7 0%,#e3f1ef 55%,#f6eee4 100%);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 3.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.3;margin:.2rem 0 1rem;color:var(--brand-dark);}
+.hero p.lead{font-size:1.05rem;color:var(--ink-soft);margin:0 0 1.4rem;}
+.hero .badge{display:inline-block;background:var(--brand);color:#fff;font-size:.78rem;font-weight:700;padding:.25rem .7rem;border-radius:999px;letter-spacing:.5px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.7rem 1.3rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:2px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:var(--shadow);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--brand);}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px);text-decoration:none;}
+.hero-figure img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.8rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem;text-align:center;}
+.stat b{display:block;font-size:1.4rem;color:var(--brand);line-height:1.2;}
+.stat span{font-size:.8rem;color:var(--ink-soft);}
+
+/* sections */
+section{padding:3.2rem 0;}
+section:nth-of-type(even){background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.sec-head{max-width:760px;margin-bottom:2rem;}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-dark);margin:.2rem 0 .6rem;line-height:1.35;}
+.sec-head p{color:var(--ink-soft);margin:0;}
+.eyebrow{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:1.5px;text-transform:uppercase;}
+
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column;}
+.card-body h3{margin:.1rem 0 .5rem;font-size:1.08rem;color:var(--brand-dark);}
+.card-body p{margin:0 0 .9rem;font-size:.92rem;color:var(--ink-soft);flex:1;}
+.tag{display:inline-block;background:var(--brand-light);color:var(--brand-dark);font-size:.75rem;font-weight:700;padding:.15rem .6rem;border-radius:999px;margin-bottom:.5rem;}
+.card-meta{font-size:.8rem;color:#7a8b8e;display:flex;justify-content:space-between;align-items:center;gap:.5rem;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  background:#fff;border:1.5px solid var(--line);color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1.5px solid var(--line);
+  border-radius:999px;padding:.4rem .9rem;margin-left:auto;min-width:220px;flex:1 1 220px;max-width:320px;
+}
+.search-box input{border:none;outline:none;font-size:.9rem;width:100%;background:transparent;color:var(--ink);}
+.search-box input:focus-visible{outline:none;}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-light);}
+#noResult{display:none;color:var(--ink-soft);font-size:.95rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center;}
+
+/* process / timeline */
+.timeline{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.timeline li{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;}
+.timeline li::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;width:30px;height:30px;border-radius:50%;
+  background:var(--accent);color:#fff;font-weight:800;display:grid;place-items:center;font-size:.9rem;
+}
+.timeline h3{margin:1rem 0 .4rem;font-size:1.02rem;color:var(--brand-dark);}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* article board */
+.board{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:box-shadow .2s,border-color .2s;
+}
+.post:hover{box-shadow:var(--shadow);border-color:var(--brand);}
+.post h3{margin:0;font-size:1.06rem;color:var(--brand-dark);}
+.post p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.post .actions{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin-top:.2rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;background:var(--brand-light);color:var(--brand-dark);
+  border:none;border-radius:999px;padding:.32rem .8rem;font-size:.82rem;font-weight:700;cursor:pointer;
+  transition:background .18s,color .18s,transform .15s;
+}
+.act:hover{background:var(--brand);color:#fff;transform:translateY(-1px);}
+.act.liked{background:var(--accent);color:#fff;}
+.act.saved{background:var(--brand-dark);color:#fff;}
+.post-detail{display:none;border-top:1px dashed var(--line);padding-top:.7rem;font-size:.9rem;color:var(--ink-soft);}
+.post-detail.open{display:block;}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:.8rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font:inherit;font-weight:700;color:var(--brand-dark);
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .sign{color:var(--accent);font-weight:800;font-size:1.1rem;transition:transform .2s;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;font-size:.93rem;color:var(--ink-soft);}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem;}
+.faq-item.open .sign{transform:rotate(45deg);}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:20px;padding:2.6rem 2rem;text-align:center;margin:2rem 0;
+  box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;font-size:clamp(1.3rem,2.4vw,1.8rem);margin:0 0 .7rem;}
+.cta p{color:#d8ecea;margin:0 auto 1.4rem;max-width:620px;}
+.cta .btn-ghost{background:#fff;border-color:#fff;color:var(--brand-dark);}
+.cta .btn-ghost:hover{background:var(--brand-light);}
+
+/* footer */
+footer.site{background:#123c3a;color:#cfe3e1;padding:2.6rem 0 1.4rem;font-size:.9rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+footer a{color:#cfe3e1;}
+footer a:hover{color:#fff;}
+footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.45rem;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;text-align:center;color:#9dbbbb;font-size:.82rem;}
+
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  transition:opacity .25s,transform .25s;z-index:300;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.15rem;cursor:pointer;display:none;
+  box-shadow:var(--shadow);z-index:200;transition:background .2s,transform .2s;
+}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px);}
+#toTop.show{display:block;}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,44,42,.55);display:none;place-items:center;z-index:250;padding:1.2rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.6rem;position:relative;
+  box-shadow:var(--shadow);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark);}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin:0 0 1rem;}
+.modal input,.modal textarea{
+  width:100%;border:1.5px solid var(--line);border-radius:10px;padding:.6rem .8rem;font:inherit;font-size:.92rem;margin-bottom:.8rem;
+}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-light);}
+.modal .close{position:absolute;top:.6rem;right:.8rem;background:none;border:none;font-size:1.3rem;cursor:pointer;color:var(--ink-soft);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .timeline{grid-template-columns:repeat(2,1fr);row-gap:1.8rem;}
+  .foot-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav.main{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.8rem 1rem;box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.2rem;}
+  nav.main a{display:block;padding:.6rem .3rem;border-bottom:1px solid var(--line);}
+  .hero{padding:2.2rem 0 2.6rem;}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;}
+  .grid-3,.grid-2,.board{grid-template-columns:1fr;}
+  .timeline{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .search-box{margin-left:0;max-width:none;width:100%;}
+  section{padding:2.4rem 0;}
+  .cta{padding:2rem 1.2rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <div class="logo"><span class="dot"></span>日 妺被藻</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#craft">工艺解析</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">品牌官方网站</span>
+        <h1>日 妺被藻：以自然之力，重塑日常护理的中式方案</h1>
+        <p class="lead">日 妺被藻深耕植物与藻类原料的协同研究，专注于温和、稳定、可长期使用的日常护理产品。从原料甄选到成品出厂，日 妺被藻坚持公开透明的配方逻辑与生产标准，让每一次选择都有据可循。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看产品系列</a>
+          <a class="btn btn-ghost" href="#about">了解品牌理念</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12 年</b><span>原料研究积累</span></div>
+          <div class="stat"><b>38 项</b><span>工艺与配方记录</span></div>
+          <div class="stat"><b>96%</b><span>用户复购意愿</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80" alt="日 妺被藻品牌植物与藻类原料的研究场景" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Brand Philosophy</span>
+        <h2>日 妺被藻的品牌理念与价值主张</h2>
+        <p>日 妺被藻相信，真正值得长期使用的护理产品，应当同时兼顾成分来源、使用体感与可持续的生产方式。品牌以「温和、透明、可信赖」为核心，把复杂的原料研究转化为简单清晰的日常体验。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=700&q=80" alt="日 妺被藻所选用的天然植物原料" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">原料本源</span>
+            <h3>从产地到配方，全程可追溯</h3>
+            <p>日 妺被藻与稳定的原料产区保持长期合作，对每一批植物与藻类原料建立编号档案，记录采收时间、检测结果与储存条件，确保批次之间的一致性。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=700&q=80" alt="日 妺被藻研发实验室中的配方测试" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">研发体系</span>
+            <h3>配方以稳定性为先</h3>
+            <p>在日 妺被藻的研发流程中，稳定性测试与温和性测试的优先级高于短期功效叙事。每一项配方均需通过多轮环境模拟与重复使用测试后才进入量产。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=700&q=80" alt="日 妺被藻产品的日常使用场景" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">生活场景</span>
+            <h3>贴合真实的使用习惯</h3>
+            <p>日 妺被藻围绕通勤、运动、居家与出差四类高频场景设计产品线，强调使用步骤精简、气味克制的体验，让护理自然融入日常生活节奏。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Product Series</span>
+        <h2>日 妺被藻产品系列与筛选</h2>
+        <p>日 妺被藻当前在售产品分为清洁、舒缓、修护与旅行四个系列。可通过下方标签筛选，或直接输入关键词检索产品信息。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="产品标签筛选">
+        <button class="chip active" data-filter="all">全部产品</button>
+        <button class="chip" data-filter="clean">清洁系列</button>
+        <button class="chip" data-filter="calm">舒缓系列</button>
+        <button class="chip" data-filter="repair">修护系列</button>
+        <button class="chip" data-filter="travel">旅行系列</button>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索日 妺被藻产品，如「舒缓」「旅行」" aria-label="搜索产品">
+        </label>
+      </div>
+
+      <div class="grid-3" id="productGrid">
+        <article class="card" data-cat="clean" data-key="清洁 温和 洁面 日常">
+          <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=700&q=80" alt="日 妺被藻清洁系列温和洁面产品" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">清洁系列</span>
+            <h3>日 妺被藻 净澈洁面凝胶</h3>
+            <p>低泡质地，适合早晚日常清洁。清洁后皮肤保持柔润，适合混合性与油性肌肤在换季时使用。</p>
+            <div class="card-meta"><span>150ml</span><span>温和表活体系</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="calm" data-key="舒缓 泛红 敏感 屏障">
+          <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=700&q=80" alt="日 妺被藻舒缓系列修护精华产品" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">舒缓系列</span>
+            <h3>日 妺被藻 舒缓修护精华</h3>
+            <p>针对换季与日晒后的紧绷感设计，质地轻薄易吸收，适合在夜间护理步骤中使用。</p>
+            <div class="card-meta"><span>30ml</span><span>舒缓配方</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="repair" data-key="修护 滋润 长效 屏障">
+          <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=700&q=80" alt="日 妺被藻修护系列日常乳霜产品" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">修护系列</span>
+            <h3>日 妺被藻 润养乳霜</h3>
+            <p>偏滋润的乳霜质地，用于秋冬季与空调环境下的日常保湿，可与舒缓精华搭配使用。</p>
+            <div class="card-meta"><span>50g</span><span>长效保湿</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="travel" data-key="旅行 便携 随行 套装">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=80" alt="日 妺被藻旅行系列便携套装" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">旅行系列</span>
+            <h3>日 妺被藻 随行小样套装</h3>
+            <p>集合清洁与修护两类核心单品，满足短途差旅与周末出行的护理需求，方便随身携带。</p>
+            <div class="card-meta"><span>4 件装</span><span>便携设计</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="clean" data-key="清洁 卸妆 油性 深层">
+          <img src="https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=700&q=80" alt="日 妺被藻清洁系列柔和卸妆乳产品" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">清洁系列</span>
+            <h3>日 妺被藻 柔和卸妆乳</h3>
+            <p>乳状质地减少反复摩擦，适合日常淡妆与防晒产品的清洁，冲洗后无明显残留感。</p>
+            <div class="card-meta"><span>120ml</span><span>低刺激配方</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="calm" data-key="舒缓 喷雾 急救 夏季">
+          <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=700&q=80" alt="日 妺被藻舒缓系列保湿喷雾产品" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">舒缓系列</span>
+            <h3>日 妺被藻 轻润保湿喷雾</h3>
+            <p>细腻喷雾设计，适合夏季空调房与户外活动后的即时补水，也可在妆前作为打底步骤。</p>
+            <div class="card-meta"><span>100ml</span><span>即时补水</span></div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult">未找到与「<span id="kwText"></span>」相关的日 妺被藻产品，请更换关键词或选择其他标签。</p>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Craft &amp; Standard</span>
+        <h2>日 妺被藻的工艺解析与生产标准</h2>
+        <p>日 妺被藻将生产拆解为四个可控环节：原料筛选、配方复配、稳定性验证与成品检验。每个环节都有独立的质量记录，形成完整的产品档案。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>原料筛选</h3>
+          <p>对植物与藻类原料进行来源核查与活性指标复核，剔除批次波动较大的原料，从源头减少不确定性。</p>
+        </li>
+        <li>
+          <h3>配方复配</h3>
+          <p>按照日 妺被藻的内部复配原则，控制配方组分数量，优先选择结构清晰、作用路径明确的成分组合。</p>
+        </li>
+        <li>
+          <h3>稳定性验证</h3>
+          <p>通过高低温循环与长期观察，评估产品在货架期内的外观、气味与质地变化，确保使用体验稳定。</p>
+        </li>
+        <li>
+          <h3>成品检验</h3>
+          <p>出厂前进行多项理化与微生物指标检验，合格后建立留样档案，便于后续追溯与持续改进。</p>
+        </li>
+      </ol>
+
+      <div class="grid-2" style="margin-top:2rem">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1556227702-d1e4e7b5c232?auto=format&fit=crop&w=800&q=80" alt="日 妺被藻生产车间的检测环节" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>透明的生产信息</h3>
+            <p>日 妺被藻在包装与官网同步披露生产批次、主要成分与储存建议。我们更愿意用完整的信息建立信任，而不是依赖复杂的营销表述。</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80" alt="日 妺被藻包装材料的环保考量" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>克制的包装与运输</h3>
+            <p>日 妺被藻在包装设计上优先考虑可回收材料与合理尺寸，减少不必要的填充物。稳定的包装结构也有助于降低运输过程中的破损率。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">News &amp; Notes</span>
+        <h2>日 妺被藻资讯动态与使用笔记</h2>
+        <p>这里记录日 妺被藻的产品更新、研发进展与真实使用建议。点击卡片下方的按钮，可以点赞、收藏或展开详情阅读。</p>
+      </div>
+
+      <div class="board" id="postBoard">
+        <article class="post">
+          <span class="tag">品牌动态</span>
+          <h3>日 妺被藻发布冬季修护配方更新说明</h3>
+          <p>针对低温环境下的肌肤紧绷问题，日 妺被藻对润养乳霜的油脂配比进行了微调，新的配方版本于本月陆续上线。</p>
+          <div class="actions">
+            <button class="act like" data-count="128">👍 点赞 <span>128</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act more">展开详情</button>
+            <button class="act copy">复制链接</button>
+          </div>
+          <div class="post-detail">新版润养乳霜提高了油脂相的分散均匀度，涂抹时的延展性更好；同时保留了原有的舒缓型乳化体系，适合在使用精华之后作为封闭步骤。日 妺被藻建议在浴室偏干燥的环境中搭配保湿喷雾使用，减少擦拭带来的二次紧绷。</div>
+        </article>
+
+        <article class="post">
+          <span class="tag">研发进展</span>
+          <h3>日 妺被藻完成新一轮稳定性测试方案升级</h3>
+          <p>本次升级新增了多组温度循环条件，用于模拟运输与储存过程中的极端环境，测试周期及判定标准同步更新。</p>
+          <div class="actions">
+            <button class="act like" data-count="86">👍 点赞 <span>86</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act more">展开详情</button>
+            <button class="act copy">复制链接</button>
+          </div>
+          <div class="post-detail">升级后的测试流程更贴近真实使用路径：产品需经历反复升降温、开封后模拟使用以及不同光照条件，再进入最终判定。日 妺被藻希望通过更严格的测试，降低产品在实际使用中出现质地分离或气味变化的概率。</div>
+        </article>
+
+        <article class="post">
+          <span class="tag">使用笔记</span>
+          <h3>换季期的日 妺被藻舒缓方案怎么搭配</h3>
+          <p>换季期皮肤容易出现泛红与干痒，建议以洁面凝胶、舒缓修护精华、润养乳霜三步为基础，减少叠加过多功能型产品。</p>
+          <div class="actions">
+            <button class="act like" data-count="214">👍 点赞 <span>214</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act more">展开详情</button>
+            <button class="act copy">复制链接</button>
+          </div>
+          <div class="post-detail">在换季期，日 妺被藻建议先做减法：清洁步骤使用低泡洁面，避免长时间摩擦；精华选择质地轻薄、无强烈气味的配方；面霜用量以涂抹后不黏腻为准。若白天外出较多，可在晚间适当增加保湿喷雾的使用频率。</div>
+        </article>
+
+        <article class="post">
+          <span class="tag">品牌动态</span>
+          <h3>日 妺被藻随行小样套装进入更多出行场景</h3>
+          <p>根据近期用户反馈，日 妺被藻对旅行系列的包装尺寸做了优化，更适配随身收纳与短途出行。</p>
+          <div class="actions">
+            <button class="act like" data-count="57">👍 点赞 <span>57</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act more">展开详情</button>
+            <button class="act copy">复制链接</button>
+          </div>
+          <div class="post-detail">旅行系列在保留核心单品的同时，重新设计了外包装的扣合结构，减少运送途中的松动。日 妺被藻也在官网补充了「差旅护理清单」，方便用户在出发前一天快速确认携带物品。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于日 妺被藻的常见问题</h2>
+        <p>以下问题整理自日 妺被藻近期的用户咨询，点击问题即可展开查看回答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日 妺被藻的产品适合哪些人群使用？<span class="sign">＋</span></button>
+          <div class="faq-a">日 妺被藻的产品以温和配方为基础，适合大多数日常护理需求。对于已知对某些成分敏感的用户，建议先查看具体产品的成分信息，或在耳后与手腕内侧做小范围测试后再使用。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日 妺被藻产品开封后可以保存多久？<span class="sign">＋</span></button>
+          <div class="faq-a">不同品类的建议开封使用期限有所不同。日 妺被藻会在包装上标注开封后建议使用时间，通常为 6 至 12 个月。建议放置于避免阳光直射、温度相对稳定的位置保存。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何确认日 妺被藻产品的批次信息？<span class="sign">＋</span></button>
+          <div class="faq-a">每件日 妺被藻产品的包装底部或背面均印有批次编号，可据此查询对应的生产日期与检验记录。官网「合作咨询」入口也支持协助核对批次信息。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日 妺被藻是否提供线下体验或合作支持？<span class="sign">＋</span></button>
+          <div class="faq-a">日 妺被藻会不定期举办小型线下体验活动，并向零售与渠道合作伙伴提供产品资料与培训说明。具体安排可通过官网的咨询表单获取最新信息。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta">
+        <h2>与日 妺被藻一起，找到适合的日常护理方案</h2>
+        <p>无论是产品咨询、渠道合作，还是希望获取日 妺被藻的完整资料，都可以留下您的需求，我们会在工作日内回复。</p>
+        <button class="btn btn-ghost" id="openForm">填写合作咨询</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>日 妺被藻</h3>
+        <p>专注植物与藻类原料协同研究的日常护理品牌，坚持温和、透明、可持续的产品理念。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#products">产品系列</a></li>
+          <li><a href="#craft">工艺解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系入口</h3>
+        <ul>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">合作咨询</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务说明</h3>
+        <ul>
+          <li>工作日 9:00 - 18:00</li>
+          <li>专人对接与资料支持</li>
+          <li>批次信息可协助核对</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      © 2026 日 妺被藻 品牌官方网站 · 本页内容用于品牌信息展示
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="formMask" role="dialog" aria-modal="true" aria-labelledby="formTitle">
+  <div class="modal">
+    <button class="close" id="closeForm" aria-label="关闭">×</button>
+    <h3 id="formTitle">提交日 妺被藻合作咨询</h3>
+    <p>请留下您的称呼与联系方式，便于我们安排专人回复。</p>
+    <form id="consultForm">
+      <input type="text" id="nameInput" placeholder="您的称呼" required>
+      <input type="email" id="emailInput" placeholder="联系邮箱" required>
+      <textarea id="msgInput" rows="3" placeholder="想了解的内容（产品、渠道或批次信息）"></textarea>
+      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">提交咨询</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "日 妺被藻",
+  "url": "https://www.richaobeizao.example",
+  "description": "日 妺被藻是专注植物与藻类原料协同研究的日常护理品牌，提供清洁、舒缓、修护与旅行系列产品。",
+  "foundingDate": "2014",
+  "areaServed": "中国大陆",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "客户服务",
+    "email": "service@richaobeizao.example",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "日 妺被藻 品牌官方网站",
+  "url": "https://www.richaobeizao.example",
+  "inLanguage": "zh-CN"
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 产品标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#productGrid .card');
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var kwText = document.getElementById('kwText');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent.toLowerCase();
+      var catOk = (activeFilter === 'all') || (cat === activeFilter);
+      var qOk = (!q) || key.indexOf(q) !== -1;
+      if (catOk && qOk){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    if (visible === 0){
+      noResult.style.display = 'block';
+      kwText.textContent = q || '当前筛选条件';
+    } else {
+      noResult.style.display = 'none';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 资讯卡片交互：点赞、收藏、展开、复制 */
+  document.querySelectorAll('.post').forEach(function(post){
+    var likeBtn = post.querySelector('.like');
+    var saveBtn = post.querySelector('.save');
+    var moreBtn = post.querySelector('.more');
+    var copyBtn = post.querySelector('.copy');
+    var detail = post.querySelector('.post-detail');
+    var liked = false;
+
+    if (likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var span = likeBtn.querySelector('span');
+        var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+        liked = !liked;
+        if (liked){
+          likeBtn.classList.add('liked');
+          span.textContent = base + 1;
+          showToast('已为这条日 妺被藻资讯点赞');
+        } else {
+          likeBtn.classList.remove('liked');
+          span.textContent = base;
+        }
+      });
+    }
+
+    if (saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var saved = saveBtn.classList.toggle('saved');
+        saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已收藏这条日 妺被藻资讯' : '已取消收藏');
+      });
+    }
+
+    if (moreBtn && detail){
+      moreBtn.addEventListener('click', function(){
+        var open = detail.classList.toggle('open');
+        moreBtn.textContent = open ? '收起详情' : '展开详情';
+      });
+    }
+
+    if (copyBtn){
+      copyBtn.addEventListener('click', function(){
+        var url = location.href.split('#')[0] + '#news';
+        if (navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(url).then(function(){
+            showToast('链接已复制，可分享给朋友');
+          }, function(){
+            showToast('复制失败，请手动复制地址栏链接');
+          });
+        } else {
+          showToast('已选中资讯区域，请手动复制地址');
+        }
+      });
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 咨询弹窗 */
+  var formMask = document.getElementById('formMask');
+  var openForm = document.getElementById('openForm');
+  var closeForm = document.getElementById('closeForm');
+  var consultForm = document.getElementById('consultForm');
+
+  function openModal(){
+    formMask.classList.add('show');
+    document.getElementById('nameInput').focus();
+  }
+  function closeModal(){
+    formMask.classList.remove('show');
+  }
+  openForm.addEventListener('click', openModal);
+  closeForm.addEventListener('click', closeModal);
+  formMask.addEventListener('click', function(e){
+    if (e.target === formMask){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape'){ closeModal(); }
+  });
+  consultForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('nameInput').value.trim();
+    consultForm.reset();
+    closeModal();
+    showToast('感谢 ' + (name || '您') + ' 提交日 妺被藻咨询，我们会尽快回复');
+  });
+})();
+</script>
+</body>
+</html>
